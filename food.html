@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla Food</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <style>
+        body {
+            padding-top: 90px;
+            /* Space for fixed navbar */
+            background-color: #6c757d;
+        }
+
+        /* HERO IMAGE */
+        .hero img {
+            width: 75%;
+            /* Desktop */
+            max-width: 500px;
+        }
+
+        @media (max-width: 768px) {
+            .hero img {
+                width: 100%;
+                /* Full width on mobile */
+            }
+        }
+
+        /* BUTTONS HOVER EFFECT */
+        .btn-custom {
+            transition: 0.3s;
+            background-color: #fff;
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+        .btn-custom:hover {
+            background-color: #0d6efd;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        /* CHAT ICON */
+        .chat-icon {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0d6efd;
+            color: #fff;
+            padding: 14px;
+            border-radius: 50%;
+            font-size: 22px;
+            z-index: 1000;
+        }
+
+        /* SCROLL UP ICON */
+        .scroll-top {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            font-size: 36px;
+            z-index: 1000;
+            color: #fff;
+        }
+
+        /* Subscription Boxes */
+        .subscription-box {
+            padding: 20px;
+            border-radius: 10px;
+            color: #fff;
+        }
+
+        .bg-gold {
+            background-color: #d4af37;
+        }
+
+        .bg-silver {
+            background-color: #c0c0c0;
+            color: #000;
+        }
+
+        .bg-bronze {
+            background-color: #cd7f32;
+        }
+
+        /* Carousel Images */
+        .carousel-inner img {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-info fixed-top px-3 py-2">
+        <!-- Left Logo -->
+        <a class="navbar-brand text-white d-flex align-items-center" href="#">
+            <img src="images/logo food.png" alt="" class="w-25 rounded me-2 mt-1"> Vanilla Food
+        </a>
+
+        <!-- Hamburger button for mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar links -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item mx-2">
+                    <a class="nav-link text-white" href="#">Home</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link text-white" href="#about">About</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link text-white" href="#contact-us">Contact</a>
+                </li>
+                <li class="nav-item mx-2">
+                    <a class="nav-link text-white" href="#plan">Our Subscriptions</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Right Buttons -->
+        <div class="d-flex ms-auto">
+            <button type="button" class="btn btn-light me-2 btn-custom">Sign Up</button>
+            <button type="button" class="btn btn-light btn-custom">Login</button>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <div class="container">
+        <div class="hero d-flex justify-content-center align-items-center flex-column text-center mt-4">
+            <img src="images/food1.webp" alt="Food image" class="img-fluid rounded border border-4">
+            <p class="text-white mt-2 fw-bold">Skip the cooking. Order your favorites now...</p>
+            <button type="button" class="btn btn-light btn-custom">Order Now</button>
+        </div>
+    </div>
+
+    <!-- FOOD DISPLAY GRID -->
+    <div class="container mt-4">
+        <div class="row align-items-center">
+            <div class="col-md-4 text-center text-md-start mb-4">
+                <img src="images/fud6.jpg" alt="Grilled Special"
+                    class="img-fluid rounded border border-4 w-75 mx-auto mx-md-0">
+                <h5 class="text-light mt-2">Grilled Special</h5>
+                <p class="text-light">Freshly prepared with rich spices and bold flavor.</p>
+            </div>
+
+            <div class="col-md-4 text-center mb-4">
+                <img src="images/fufu n soup.jpg" alt="Fufu & Soup"
+                    class="img-fluid rounded border border-4 w-75 mx-auto">
+                <h5 class="text-light mt-2">Fufu & Soup</h5>
+                <p class="text-light">A classic favorite, slow-cooked and deeply satisfying.</p>
+            </div>
+
+            <div class="col-md-4 text-center text-md-end mb-4">
+                <img src="images/fud5.jpg" alt="Chef’s Delight"
+                    class="img-fluid rounded border border-4 w-75 mx-auto mx-md-0">
+                <h5 class="text-light mt-2">Chef’s Delight</h5>
+                <p class="text-light">Perfectly made to warm your soul and fill you up.</p>
+            </div>
+        </div>
+
+        <div class="text-center text-md-start my-4">
+            <p class="text-white mb-0">“Order instantly and get your food delivered safely, right to your door.”</p>
+            <h4 class="fw-bold mt-2">
+                <button type="button" class="btn btn-light btn-custom">Order Now</button>
+                <span class="text-info">Eat in Minutes.</span>
+            </h4>
+        </div>
+    </div>
+
+    <!-- BULK DELIVERY SECTION -->
+    <div class="bg-light py-4">
+        <div class="container text-end">
+            <h2 class="fw-bold">Ordering for more?</h2>
+            <p class="fw-bold">Choose bowls and larger quantities for easy bulk meals.</p>
+        </div>
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner text-center">
+                <div class="carousel-item active">
+                    <img src="images/chicken bucket 2.jpg" class="d-block w-100 w-md-50 mx-auto rounded" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-light fw-bold">Crispy <span class="text-warning">Chicken</span> Bucket</h5>
+                        <p class="text-light">Golden, crunchy, and packed with flavor — perfect for sharing or keeping
+                            all to yourself.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/new chick buckt.jpg" class="d-block w-100 w-md-50 mx-auto rounded" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-light fw-bold">Bucket of Happiness</h5>
+                        <p class="text-light fw-bold">A feast of crispy goodness you’ll keep coming back for.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/chicken bucket1.jpg" class="d-block w-100 w-md-50 mx-auto rounded" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5 class="text-light">Signature Chicken Bucket</h5>
+                        <p class="text-light">Perfectly seasoned, expertly fried, and made to share.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="text-center my-3">
+            <button type="button" class="btn btn-light btn-custom">Order Now</button>
+        </div>
+    </div>
+
+    <!-- SUBSCRIPTION PACKAGES -->
+    <h3 class="text-center fw-bold py-5 text-light " id="plan">Get Our Customer Subscription Package at a Very
+        Affordable Rate</h3>
+
+    <div class="container">
+        <p class="text-center text-light mb-4">
+            Fresh, delicious meals delivered without the hassle.
+            Click the <a href="food link" class="fw-bold">link</a> to join our subscription and start enjoying
+            stress-free
+            eating.
+        </p>
+
+        <div class="row text-center justify-content-center">
+            <!-- Gold Package -->
+            <div class="col-md-4 col-12 mb-3 subscription-box bg-gold">
+                <h2>Gold Package</h2>
+                <p>$90,000/month</p>
+                <p>Unlimited plan offer</p>
+                <p>Eat unlimited from 8-2pm</p>
+                <p>Special dining space in cafeteria</p>
+                <p>Get meals delivered anytime</p>
+            </div>
+
+            <!-- Silver Package -->
+            <div class="col-md-4 col-12 mb-3 subscription-box bg-silver mx-md-2">
+                <h2>Silver Package</h2>
+                <p>$60,000/month</p>
+                <p>Daily service</p>
+                <p>Home delivery also allowed</p>
+                <p>One lunch daily</p>
+                <p>Coffee & pastry every evening</p>
+            </div>
+
+            <!-- Bronze Package -->
+            <div class="col-md-4 col-12 mb-3 subscription-box bg-bronze">
+                <h2>Bronze Package</h2>
+                <p>$30,000/month</p>
+                <p>One meal daily</p>
+                <p>Few extra packages</p>
+                <p>No home delivery allowed</p>
+                <p>Place order before arrival</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ABOUT US -->
+    <div class="container bg-light my-5 py-4" id="about">
+        <h3 class="text-center py-3">About Us</h3>
+        <p class="text-center">
+            We’re more than a restaurant—we’re a new way of dining. Our subscription model is
+            designed for people who love good food and value simplicity. By removing the need
+            to pay per meal, we create a seamless experience focused on quality, consistency,
+            and community.
+            <br><br>
+            Welcome to dining without friction.
+        </p>
+    </div>
+
+    <!-- CONTACT US -->
+    <div class="container mb-5" id="contact-us">
+        <div class="row bg-light rounded p-3">
+            <h2 class="text-center py-4">CONTACT US</h2>
+            <div class="col-md-6 col-12 mb-3 text-center text-md-start">
+                <p class="fw-bold text-dark">Email: vanillafoodindustry@gmail.com</p>
+                <p class="fw-bold text-dark">Phone: +2348137538841</p>
+                <p class="fw-bold text-dark">Address: Tombia, Yenegoa, Bayelsa State</p>
+                <p class="fw-bold text-dark">Working Hours: 8am to 6pm daily</p>
+            </div>
+            <div class="col-md-6 col-12 text-center text-md-end position-relative">
+                <img src="images/contact us.jpg" alt="Contact Us" class="img-fluid rounded mb-3">
+                <!-- Chat Icon -->
+                <a href="#" class="chat-icon">
+                    <i class="bi bi-chat-dots-fill"></i>
+                </a>
+                <!-- Scroll Up Icon -->
+                <a href="#" class="scroll-top">
+                    <i class="bi bi-arrow-up-circle-fill"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

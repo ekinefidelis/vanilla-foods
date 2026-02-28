@@ -1,0 +1,59 @@
+.hero {
+    height: 100vh;
+}
+
+.move-up {
+    margin-top: -180px;
+    /* adjust this value */
+}
+
+.a {
+    background-color: #030303;
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+}
+
+.c {
+    background-color: #ff6b35;
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.d {
+    width: 500px;
+    background-color: blue;
+}
+
+.chat-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0d6efd;
+    /* Bootstrap primary */
+    color: #fff;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 24px;
+    z-index: 1000;
+    text-decoration: none;
+}
+
+body {
+    padding-top: 80px;
+    /* adjust to navbar height */
+}
